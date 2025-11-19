@@ -85,7 +85,6 @@ export class AnkiMcpServer {
 
 		// Tool handlers
 		this.server.setRequestHandler(ListToolsRequestSchema, async () => {
-			await this.checkConnection();
 			return this.toolHandler.getToolSchema();
 		});
 
